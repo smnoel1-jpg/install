@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "erro": null,
+ "itens": [
+  {
+   "url": "https://www.youtube.com/watch?v=tXhoOuLV4cY",
+   "titulo": "The Wendigo | Scary Short Horror Film (Sony FX3 + SIRUI 40mm)",
+   "views": 1086736,
+   "duracao": 74,
+   "canal": "CO2",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kKptF797u5E",
+   "titulo": "Warden (Minecraft) vs Wendigo (Myth / Urban legend)",
+   "views": 5235,
+   "duracao": 64,
+   "canal": "Erdi Lesmana",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=4ctCC-UDLsE",
+   "titulo": "Legend Of The Wendigo Trailer (2019)",
+   "views": 3093,
+   "duracao": 59,
+   "canal": "Snowblind Film Collective",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/U0Ra_P1Zjos",
+   "titulo": "The Wendigo: Never Answer When It Calls 🥶",
+   "views": 8,
+   "duracao": 90,
+   "canal": "ThingsThatNowUKnow",
+   "plataforma": "youtube"
+  }
+ ]
+}

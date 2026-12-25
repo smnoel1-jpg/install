@@ -1,0 +1,11 @@
+# build output
+**/motor/render/
+**/motor/stills/
+**/conferir.jpg
+**/c6.jpg
+**/*.log
+# secrets and installed packages
+.env
+.env.*
+node_modules/
+__pycache__/

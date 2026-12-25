@@ -1,0 +1,1098 @@
+{
+ "elenco": {
+  "heroi": {
+   "cor": "ambar",
+   "acessorio": "cachecol"
+  },
+  "avo": {
+   "cor": "teal",
+   "acessorio": "chapeu"
+  },
+  "wendigo": {
+   "cor": "#9fc4d8"
+  },
+  "kid": {
+   "cor": "verde",
+   "altura": 1.1,
+   "acessorio": "mochila"
+  }
+ },
+ "cenas": [
+  {
+   "t": 0,
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "geral",
+    "lado": 30,
+    "move": "lateral"
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": -3,
+     "z": 1,
+     "acoes": [
+      {
+       "t": 0,
+       "pose": "anda",
+       "para": [
+        0,
+        1
+       ],
+       "expr": "neutro"
+      },
+      {
+       "t": "f1:woods",
+       "pose": "parado",
+       "expr": "surpreso"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -3,
+     "escala": 1.3
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -4,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -2.2,
+     "z": -6,
+     "escala": 1.1
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5.5,
+     "z": -1.5,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -1,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 1,
+     "z": -8,
+     "escala": 1.8
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.2,
+   "lugar": {
+    "texto": "The winter woods \u00b7 after dark",
+    "t": 0.2
+   }
+  },
+  {
+   "t": "f1:don't",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "close",
+    "lado": 15,
+    "move": "empurra",
+    "mao": 1.5
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 1,
+     "pose": "parado",
+     "expr": "medo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -3,
+     "escala": 1.3
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -4,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -2.2,
+     "z": -6,
+     "escala": 1.1
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5.5,
+     "z": -1.5,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -1,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 1,
+     "z": -8,
+     "escala": 1.8
+    }
+   ],
+   "clima": "neve",
+   "tremores": [
+    "f1:answer"
+   ]
+  },
+  {
+   "t": "f2",
+   "cenario": "quarto",
+   "hora": "noite",
+   "camera": {
+    "plano": "geral",
+    "lado": 0,
+    "move": "empurra",
+    "zoom": 1.15
+   },
+   "personagens": [
+    {
+     "quem": "avo",
+     "x": -0.7,
+     "z": 0,
+     "pose": "senta",
+     "expr": "determinado",
+     "olha": 50
+    },
+    {
+     "quem": "kid",
+     "x": 0.6,
+     "z": 0.2,
+     "pose": "parado",
+     "expr": "surpreso",
+     "olha": -50
+    }
+   ],
+   "props": [
+    {
+     "tipo": "fogueira",
+     "x": 0,
+     "z": -1
+    }
+   ],
+   "clima": "brasas"
+  },
+  {
+   "t": "f2:twice",
+   "cenario": "quarto",
+   "hora": "noite",
+   "camera": {
+    "plano": "close",
+    "alvo": "avo",
+    "lado": -15,
+    "move": "empurra"
+   },
+   "personagens": [
+    {
+     "quem": "avo",
+     "x": 0,
+     "z": 0,
+     "pose": "aponta",
+     "expr": "determinado"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "fogueira",
+     "x": 1.4,
+     "z": -1
+    }
+   ],
+   "clima": "brasas",
+   "tremores": [
+    "f2:twice"
+   ]
+  },
+  {
+   "t": "f3",
+   "cenario": "quarto",
+   "hora": "noite",
+   "camera": {
+    "plano": "close",
+    "alvo": "kid",
+    "lado": 20,
+    "move": "empurra"
+   },
+   "personagens": [
+    {
+     "quem": "kid",
+     "x": 0,
+     "z": 0,
+     "pose": "parado",
+     "expr": "surpreso"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "fogueira",
+     "x": -1.4,
+     "z": -1
+    }
+   ],
+   "clima": "brasas"
+  },
+  {
+   "t": "f4",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "contra",
+    "alvo": [
+     0,
+     3,
+     -5
+    ],
+    "lado": 0,
+    "move": "sobe",
+    "zoom": 0.7
+   },
+   "personagens": [
+    {
+     "quem": "wendigo",
+     "x": 0,
+     "z": -9,
+     "pose": "parado",
+     "expr": "fechado",
+     "escala": 4.5,
+     "olha": 0
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -4,
+     "escala": 1.5
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -5,
+     "escala": 1.7
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -7,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 6,
+     "z": -8,
+     "escala": 1.0
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.8,
+   "tremores": [
+    "f4:Wendigo"
+   ],
+   "titulo": {
+    "texto": "THE WENDIGO",
+    "t": "f4:Wendigo",
+    "dur": 1.2
+   }
+  },
+  {
+   "t": "f4:winter",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "geral",
+    "lado": -30,
+    "move": "empurra"
+   },
+   "personagens": [],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -3,
+     "escala": 1.3
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -4,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -2.2,
+     "z": -6,
+     "escala": 1.1
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5.5,
+     "z": -1.5,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -1,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 1,
+     "z": -8,
+     "escala": 1.8
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.6
+  },
+  {
+   "t": "f5",
+   "cenario": "vazio",
+   "hora": "noite",
+   "camera": {
+    "plano": "medio",
+    "alvo": [
+     0,
+     1,
+     0
+    ],
+    "lado": 10,
+    "move": "empurra",
+    "zoom": 0.9
+   },
+   "personagens": [],
+   "props": [
+    {
+     "tipo": "estante",
+     "x": -1.2,
+     "z": -0.5
+    },
+    {
+     "tipo": "mesa",
+     "x": 1.0,
+     "z": 0
+    },
+    {
+     "tipo": "cadeira",
+     "x": 2.0,
+     "z": 0.4,
+     "rot": 40
+    }
+   ],
+   "nevoa": 1.3
+  },
+  {
+   "t": "f6",
+   "cenario": "quarto",
+   "hora": "noite",
+   "camera": {
+    "plano": "geral",
+    "lado": 20,
+    "move": "empurra"
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 1,
+     "z": 0,
+     "acoes": [
+      {
+       "t": "f6",
+       "pose": "senta",
+       "expr": "neutro"
+      },
+      {
+       "t": "f6:heard",
+       "pose": "susto",
+       "expr": "surpreso"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "tipo": "porta",
+     "x": 0,
+     "z": -2.85
+    },
+    {
+     "tipo": "mesa",
+     "x": 2.2,
+     "z": -1.8
+    },
+    {
+     "tipo": "cama",
+     "x": -2.6,
+     "z": -1.4,
+     "rot": 90
+    }
+   ],
+   "lugar": {
+    "texto": "One January",
+    "t": "f6+0.1"
+   }
+  },
+  {
+   "t": "f7",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "aereo",
+    "lado": 20,
+    "move": "orbita"
+   },
+   "personagens": [],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -3,
+     "escala": 1.3
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -4,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -2.2,
+     "z": -6,
+     "escala": 1.1
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5.5,
+     "z": -1.5,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -1,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 1,
+     "z": -8,
+     "escala": 1.8
+    },
+    {
+     "tipo": "pedra",
+     "x": -1.5,
+     "z": 0.6,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -1.0,
+     "z": 0.95,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.5,
+     "z": 0.6,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 0.0,
+     "z": 0.95,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 0.5,
+     "z": 0.6,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 1.0,
+     "z": 0.95,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 1.5,
+     "z": 0.6,
+     "escala": 0.14
+    }
+   ],
+   "clima": "neve",
+   "congela": {
+    "t": "f7:nine",
+    "numero": "9 days",
+    "rotulo": "since his brother vanished",
+    "dur": 1.4
+   }
+  },
+  {
+   "t": "f8",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "medio",
+    "alvo": "heroi",
+    "lado": 35,
+    "move": "empurra",
+    "mao": 2
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 0,
+     "acoes": [
+      {
+       "t": "f8",
+       "pose": "acena",
+       "expr": "feliz"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "tipo": "porta",
+     "x": 0,
+     "z": -1.4
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -3,
+     "escala": 1.3
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -4,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -2.2,
+     "z": -6,
+     "escala": 1.1
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5.5,
+     "z": -1.5,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -1,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 1,
+     "z": -8,
+     "escala": 1.8
+    }
+   ],
+   "clima": "neve",
+   "tremores": [
+    "f8:answered"
+   ]
+  },
+  {
+   "t": "f9",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "close",
+    "alvo": "heroi",
+    "lado": -20,
+    "move": "empurra",
+    "mao": 1.5
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 0,
+     "pose": "parado",
+     "expr": "surpreso"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -3,
+     "escala": 1.3
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3.5,
+     "z": -4,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -2.2,
+     "z": -6,
+     "escala": 1.1
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5.5,
+     "z": -1.5,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -6,
+     "z": -1,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 1,
+     "z": -8,
+     "escala": 1.8
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.3
+  },
+  {
+   "t": "f9:again",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "contra",
+    "alvo": "heroi",
+    "lado": 15,
+    "move": "sobe"
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 1,
+     "pose": "susto",
+     "expr": "medo"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -3,
+     "z": -3,
+     "escala": 1.6
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 3,
+     "z": -4,
+     "escala": 1.9
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.4,
+   "tremores": [
+    "f9:above"
+   ]
+  },
+  {
+   "t": "f10",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "contra",
+    "alvo": [
+     0,
+     2.2,
+     -3
+    ],
+    "lado": 12,
+    "move": "sobe",
+    "zoom": 0.8
+   },
+   "personagens": [
+    {
+     "quem": "wendigo",
+     "x": 0,
+     "z": -3,
+     "pose": "parado",
+     "expr": "fechado",
+     "escala": 4.2,
+     "olha": 0
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -4,
+     "escala": 1.5
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 4,
+     "z": -5,
+     "escala": 1.7
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.5,
+   "tremores": [
+    "f10:legs"
+   ],
+   "flashes": [
+    "f10:ribs"
+   ]
+  },
+  {
+   "t": "f10:never",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "geral",
+    "lado": 0,
+    "move": "empurra",
+    "zoom": 0.85
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0.9,
+     "z": 1.5,
+     "pose": "treme",
+     "expr": "medo",
+     "olha": 180
+    },
+    {
+     "quem": "wendigo",
+     "x": -0.6,
+     "z": -4,
+     "pose": "parado",
+     "expr": "fechado",
+     "escala": 2.8,
+     "olha": 0
+    }
+   ],
+   "props": [
+    {
+     "tipo": "pinheiro",
+     "x": -4,
+     "z": -4,
+     "escala": 1.5
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 4,
+     "z": -5,
+     "escala": 1.7
+    }
+   ],
+   "clima": "neve",
+   "nevoa": 1.3
+  },
+  {
+   "t": "f11",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "aereo",
+    "lado": 0,
+    "move": "empurra"
+   },
+   "personagens": [],
+   "props": [
+    {
+     "tipo": "porta",
+     "x": -3,
+     "z": 0,
+     "rot": 90
+    },
+    {
+     "tipo": "pedra",
+     "x": -2.3,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -1.8499999999999999,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -1.4,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.9499999999999997,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.4999999999999998,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.04999999999999982,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 0.40000000000000036,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 0.8500000000000001,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 1.3000000000000003,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -5,
+     "z": -4,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5,
+     "z": -4,
+     "escala": 1.0
+    }
+   ],
+   "nevoa": 0.8,
+   "clima": "neve"
+  },
+  {
+   "t": "f11:They",
+   "cenario": "neve",
+   "hora": "noite",
+   "camera": {
+    "plano": "plongee",
+    "alvo": [
+     0.7,
+     0,
+     0.2
+    ],
+    "lado": 25,
+    "move": "empurra",
+    "zoom": 1.1
+   },
+   "personagens": [],
+   "props": [
+    {
+     "tipo": "porta",
+     "x": -3,
+     "z": 0,
+     "rot": 90
+    },
+    {
+     "tipo": "pedra",
+     "x": -2.3,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -1.8499999999999999,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -1.4,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.9499999999999997,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.4999999999999998,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": -0.04999999999999982,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 0.40000000000000036,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 0.8500000000000001,
+     "z": 0.35,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pedra",
+     "x": 1.3000000000000003,
+     "z": 0.0,
+     "escala": 0.14
+    },
+    {
+     "tipo": "pinheiro",
+     "x": -5,
+     "z": -4,
+     "escala": 1.0
+    },
+    {
+     "tipo": "pinheiro",
+     "x": 5,
+     "z": -4,
+     "escala": 1.0
+    }
+   ],
+   "nevoa": 0.8,
+   "clima": "neve"
+  },
+  {
+   "t": "f12",
+   "cenario": "quarto",
+   "hora": "noite",
+   "camera": {
+    "plano": "medio",
+    "alvo": "heroi",
+    "lado": 30,
+    "move": "empurra"
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 0,
+     "pose": "parado",
+     "expr": "surpreso"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "porta",
+     "x": -1.8,
+     "z": -2.6
+    },
+    {
+     "tipo": "tela",
+     "x": 2,
+     "z": -2.6
+    }
+   ]
+  },
+  {
+   "t": "f12:name",
+   "cenario": "quarto",
+   "hora": "noite",
+   "camera": {
+    "plano": "contra",
+    "alvo": "heroi",
+    "lado": -35,
+    "move": "empurra"
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 0,
+     "pose": "parado",
+     "expr": "surpreso"
+    }
+   ],
+   "props": [
+    {
+     "tipo": "porta",
+     "x": -1.8,
+     "z": -2.6
+    },
+    {
+     "tipo": "tela",
+     "x": 2,
+     "z": -2.6
+    }
+   ],
+   "tremores": [
+    "f12:name"
+   ]
+  },
+  {
+   "t": "f12:make",
+   "cenario": "vazio",
+   "hora": "noite",
+   "camera": {
+    "plano": "close",
+    "alvo": "heroi",
+    "lado": 0,
+    "move": "empurra",
+    "mao": 2
+   },
+   "personagens": [
+    {
+     "quem": "heroi",
+     "x": 0,
+     "z": 0,
+     "pose": "treme",
+     "expr": "medo"
+    }
+   ],
+   "props": [],
+   "nevoa": 1.6,
+   "escurece": true,
+   "tremores": [
+    "f12:saying"
+   ]
+  }
+ ]
+}

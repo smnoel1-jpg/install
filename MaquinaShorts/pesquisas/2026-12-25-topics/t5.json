@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "erro": null,
+ "itens": [
+  {
+   "url": "https://www.youtube.com/watch?v=5tLJCvKsnyo",
+   "titulo": "Universal Pictures / Legendary Entertainment (Krampus)",
+   "views": 218820,
+   "duracao": 46,
+   "canal": "ifrequire",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gbA4H_UYgNQ",
+   "titulo": "The Legend of the Krampus A Christmas Poem",
+   "views": 81478,
+   "duracao": 68,
+   "canal": "Maddie444",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6EIvv4BqUI0",
+   "titulo": "KRAMPUS - Ancient Legend",
+   "views": 7653,
+   "duracao": 64,
+   "canal": "Paramount Pictures New Zealand",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QvF_-5p6ZIo",
+   "titulo": "The legend of Krampus",
+   "views": 3,
+   "duracao": 40,
+   "canal": "Lorewoken",
+   "plataforma": "youtube"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/jHqa-Tle6SI",
+   "titulo": "Legend of Krampus",
+   "views": 3,
+   "duracao": 62,
+   "canal": "Juzzo",
+   "plataforma": "youtube"
+  }
+ ]
+}

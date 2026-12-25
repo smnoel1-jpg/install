@@ -1,0 +1,7 @@
+{"versao": 1,
+ "nicho": {"tipo": "pronto", "id": "08-terror", "links": []},
+ "idioma": "en",
+ "voz": {"provedor": "elevenlabs", "voice_id": "BVPhWQykET1TSvfGzrUr", "model_id": "eleven_v4", "nome": "Jack"},
+ "estilo": "stickman-cinematico",
+ "redes": {"jay": false, "contas": []},
+ "criado_em": "2026-12-25T20:07:41Z"}

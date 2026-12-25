@@ -1,0 +1,106 @@
+{
+ "titulo": "Never answer if the winter woods call your name",
+ "idioma": "en",
+ "nicho": "08-terror",
+ "estilo": "stickman-cinematico",
+ "gancho": "If someone calls your name in the winter woods, don't answer.",
+ "humor": "terror",
+ "falas": [
+  {
+   "id": 1,
+   "texto": "If someone calls your name in the winter woods, don't answer.",
+   "visual": "man alone on a snowy trail at night stops; his name floats out of the dark",
+   "virada": false
+  },
+  {
+   "id": 2,
+   "texto": "My grandfather made me promise. Twice.",
+   "visual": "old man by a fire grips a boy's shoulder, holds up two fingers",
+   "virada": false
+  },
+  {
+   "id": 3,
+   "texto": "Why, Grandpa?",
+   "visual": "boy looks up, firelight",
+   "virada": false
+  },
+  {
+   "id": 4,
+   "texto": "Because it might be the Wendigo. The winter hunger.",
+   "visual": "snow blows past; a huge shadow between pines",
+   "virada": true
+  },
+  {
+   "id": 5,
+   "texto": "The more it eats, the hungrier it gets.",
+   "visual": "empty cabin, bare shelves, door swinging",
+   "virada": false
+  },
+  {
+   "id": 6,
+   "texto": "One January, a trapper heard his brother calling him.",
+   "visual": "trapper in a cabin lifts his head at the window",
+   "virada": true
+  },
+  {
+   "id": 7,
+   "texto": "His brother had been missing for nine days.",
+   "visual": "stat card: 9 DAYS; snowed-over footprints",
+   "virada": false
+  },
+  {
+   "id": 8,
+   "texto": "The trapper answered.",
+   "visual": "trapper opens the door, shouts into the dark; freeze frame",
+   "virada": true
+  },
+  {
+   "id": 9,
+   "texto": "The voice stopped. Then it said his name again, from high above the trees.",
+   "visual": "trapper slowly looks up",
+   "virada": false
+  },
+  {
+   "id": 10,
+   "texto": "He saw long, thin legs. Then ribs. He never saw the face.",
+   "visual": "piece-by-piece reveal: legs, ribs, shadow above frame",
+   "virada": true
+  },
+  {
+   "id": 11,
+   "texto": "In the morning, there was one set of footprints. They left the cabin, and just stopped.",
+   "visual": "dawn, footprints end in clean snow",
+   "virada": false
+  },
+  {
+   "id": 12,
+   "texto": "So tonight, if you hear your name... make sure you can see who's saying it.",
+   "visual": "dark window; a whisper; freeze on the viewer's side",
+   "virada": true
+  }
+ ],
+ "legenda": true,
+ "referencias": [
+  {
+   "url": "https://www.youtube.com/shorts/pmgLpWKGdzM",
+   "views": 14385216,
+   "titulo": "If you hear a whistle in the woods, don't answer (Curupira)",
+   "gancho": "rule warning + why, Grandma?",
+   "estrutura": "rule → name → someone breaks it → footprints → chase"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/qBRqjWrxmhI",
+   "views": 4630855,
+   "titulo": "Screaming plant (library figure)",
+   "gancho": "prohibition",
+   "estrutura": "prohibition → legend → real detail"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/xjLn1ymNFwk",
+   "views": 3457446,
+   "titulo": "If you hear these sirens, run (library figure)",
+   "gancho": "if you hear this, run",
+   "estrutura": "countdown of sounds, worst last"
+  }
+ ]
+}
